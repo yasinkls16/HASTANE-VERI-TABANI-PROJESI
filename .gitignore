@@ -1,0 +1,4 @@
+# Access kilit dosyası (veritabanı açıkken oluşur)
+*.laccdb
+# Office geçici dosyaları
+~$*
